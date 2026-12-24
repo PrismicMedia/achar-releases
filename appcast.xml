@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>aChar for Mac</title>
+    <link>https://achar-browser.ayshaalm.chatgpt.site/</link>
+    <description>Signed updates for aChar on macOS.</description>
+    <sparkle:bundleIdentifier>com.ardia.browser</sparkle:bundleIdentifier>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: /WVOtzg+CdvgpApFR7yADN+LFy9/EDy7yf+DqQ0C/y4SrggMlP3rNiiyQAzfxF3kKFeGQpv4Rc9kGAFFO2WaAw==
+length: 646
+-->
