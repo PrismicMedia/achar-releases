@@ -5,7 +5,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>aChar for Mac</title>
-        <link>https://achar-browser.ayshaalm.chatgpt.site/</link>
+        <link>https://tryfecta.ai/achar/</link>
         <description>Signed updates for aChar on macOS.</description>
         <sparkle:bundleIdentifier>com.prismicmedia.achar.mac</sparkle:bundleIdentifier>
         <item>
@@ -41,6 +41,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 22uGB0Yx2rgNzqIlNdJV4DULOcn9H5Gp6dJ6mEC5Yqqd3bj/u3i5iaZ0spDyC3dLvFmwRRUERDVTkwZNA7OCBQ==
-length: 3042
+edSignature: EYlVATpvnzrRgO+fwSqydw+QZzT7Tn+2dJo67QvxtsB4BNKE+aJRdI1I6csCrXREzlwPezq2wQwLrdhMg2d1CQ==
+length: 3024
 -->
