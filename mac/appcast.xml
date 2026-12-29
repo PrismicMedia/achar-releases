@@ -9,6 +9,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for aChar on macOS.</description>
         <sparkle:bundleIdentifier>com.prismicmedia.achar.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.3.0</title>
+            <pubDate>Tue, 29 Dec 2026 15:13:43 +0300</pubDate>
+            <link>https://github.com/PrismicMedia/achar-releases/releases/tag/v0.3.0</link>
+            <sparkle:version>141</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/PrismicMedia/achar-releases/releases/download/v0.3.0/aChar-0.3.0.zip" length="235266330" type="application/octet-stream" sparkle:edSignature="SJ11FduJnngAM3wsjpDMqAyJkZULoItT6pEUHTQNK/gfbLrwrvSL2pHXzIM3IDO3GRvL0jF8S26XNWvONK7YAQ=="/>
+        </item>
+        <item>
             <title>0.2.51</title>
             <pubDate>Mon, 28 Dec 2026 19:56:11 +0300</pubDate>
             <link>https://github.com/PrismicMedia/achar-releases/releases/tag/v0.2.51</link>
@@ -51,6 +61,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: xIy4FtkCfViqWe2ENYHt59i8/D4ALkNNnf/MbAKiyMhM74Im3HuLjoPCq39VyrKBxeZwYqGamQLzd+KeolBzAA==
-length: 3812
+edSignature: 3ANC72hIApMuG55JvZVWk/zdc7OVhTrzfjIQLN2uY0nZZZUSpY9hwH3GpzvgiuFc0Imrgsx+Y9R+PkJanB0nDg==
+length: 4595
 -->
